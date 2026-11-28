@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noah Holland: projects</title>
+<meta name="description" content="Things I've built: market-risk tools, quant research, and what they taught me.">
+<style>
+:root{--bg:#0d1117;--fg:#e6edf3;--mute:#8b949e;--line:#21262d;--acc:#f0b429}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
+main{max-width:720px;margin:0 auto;padding:56px 22px 80px}
+h1{font-size:30px;margin:0 0 6px;letter-spacing:-.02em}.sub{color:var(--mute);margin:0 0 40px}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);margin:44px 0 14px;font-weight:600}
+.p{border-top:1px solid var(--line);padding:22px 0}
+.p h3{margin:0;font-size:19px}.meta{color:var(--mute);font-size:14px;margin:2px 0 10px}
+.p p{margin:8px 0}ul{margin:8px 0 8px 18px;padding:0}li{margin:3px 0}
+.k{color:var(--acc);font-weight:600}
+a{color:var(--fg);text-decoration:underline;text-decoration-color:#484f58;text-underline-offset:3px}a:hover{text-decoration-color:var(--acc)}
+.links a{margin-right:16px;font-size:15px}
+footer{color:var(--mute);font-size:14px;margin-top:56px;border-top:1px solid var(--line);padding-top:18px}
+</style></head><body><main>
+<h1>Noah Holland</h1>
+<p class="sub">Financial Mathematics, University of Sheffield. I build tools for markets, then check where they break.</p>
+
+<h2>Last 30 days</h2>
+<div class="p">
+<h3>Storm Chaser</h3>
+<div class="meta">DurHack 2026 · solo · Python, FastAPI, React · November 2026</div>
+<p>A weather radar for markets, built in 24 hours for SGX's brief: warn a trader before the storm hits. Any price feed becomes one 0-100 storm score (green, watch, warning, tornado) from five signals.</p>
+<ul>
+<li>Replayed three real crises: SGX USDJPY (tornado with <span class="k">5.0%</span> still to fall), FTX 2022 (fired with <span class="k">21%</span> still to fall), UK mini-budget 2022 (fired <span class="k">2.8 hours</span> before the low).</li>
+<li>150 backend tests. The browser demo matches the Python engine on 2.3 million values, with 0 differences.</li>
+<li>Limit: thresholds were tuned on those same three datasets, so it's a sanity check, not a backtest.</li>
+</ul>
+<p class="links"><a href="https://noaholland.github.io/storm-chaser/">Live demo</a><a href="https://github.com/noaholland/storm-chaser">Code</a></p>
+</div>
+
+<h2>Research</h2>
+<div class="p">
+<h3>BTC direction transformer</h3>
+<div class="meta">PyTorch · walk-forward evaluation · 2026</div>
+<p>A small transformer that predicts whether BTC rises over the next 8 hours from price, perp funding, spot-ETF flows and the trading-session clock, with a Kelly-sized execution bot on top.</p>
+<ul>
+<li>Strict walk-forward test over 7 quarters it never saw: <span class="k">AUC 0.511</span>, no better than a coin flip, and no better than a logistic baseline.</li>
+<li>The point of the write-up: an honest null result, and the bot stays in dry-run.</li>
+</ul>
+<p class="links"><a href="https://github.com/noaholland/btc-direction-transformer">Code and results</a></p>
+</div>
+
+<footer>Updated November 2026 · <a href="https://github.com/noaholland">github.com/noaholland</a></footer>
+</main></body></html>
